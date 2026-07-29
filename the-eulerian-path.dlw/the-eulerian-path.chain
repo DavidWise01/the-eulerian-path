@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 2031
+slug  : the-eulerian-path
+seal  : c6a41206b716997eb16d30174d87cb6fd41f364e53c28ecaf177ee54bb2c5044
+prev  : ecf336282f4b70ca24da0af2103aba04e2f3987298a23b28da6918f97504333b
+link  : c17aa11c59876c174bc862061747d28475144a70ed75bc67fbc0b1c605b0abed
+head  : ce7d6b79ef8db928459970ea83f5d2623f2e5aea7c65ac679f386db94daa4f92
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
